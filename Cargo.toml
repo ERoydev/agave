@@ -146,7 +146,7 @@ exclude = ["programs/sbf", "svm/tests/example-programs"]
 resolver = "2"
 
 [workspace.package]
-version = "3.0.7"
+version = "3.0.6"
 authors = ["Anza Maintainers <maintainers@anza.xyz>"]
 repository = "https://github.com/anza-xyz/agave"
 homepage = "https://anza.xyz/"
